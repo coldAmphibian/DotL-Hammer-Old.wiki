@@ -1,4 +1,7 @@
 ##Champion completion status
+
+If you would like to work on a champion, place your email in the field in which you're working in. This is so that if someone wants to collaborate with you, they can do so by messaging you using that email.
+
 Champion | Import | Model | Sounds | Voice | Art
 --- |:---:|:---:|:---:|:---:|:---:
 Aatrox | None | None | None | None | None
