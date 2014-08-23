@@ -39,7 +39,8 @@ Blitzcrank, Urgot | Pudge
 Veigar | Outworld Devourer
 Nocturne | Spectre
 Nautilus, Fizz, Nami | Any of the Slitheen (Naga Siren, Slardar, Slark)
-Master Yi, Fiora, Darius, Garen | Juggernaut!, Emberspirit
+Master Yi, Fiora, Garen | Juggernaut!, Emberspirit
+Darius | Axe
 Malzahar | Bane
 Shaco | Riki
 Heimerdinger, Viktor, Jayce | Tinker
