@@ -2,7 +2,7 @@
 ![](http://i.imgur.com/iSu15SN.jpg)
 Image may be a bit dated but works well as a rough guide.
 
-Mandatory lines: 
+#####Mandatory lines: 
 * "Shitty Wizard"
 * "Crummy Wizard"
 * At least 1
@@ -12,7 +12,7 @@ Mandatory lines:
   * Thanks
 * A "First Blood" line
 
-Recommended:
+#####Recommended:
 * 6 or more lines for purchasing certain items
   * lines can be for questionable items as well (like Rabbadon's on Vayne)
 * Domination lines for rivals and friends in lore
