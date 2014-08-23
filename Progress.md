@@ -4,5 +4,5 @@ This is where the non-nice progress can be posted. The prettier stuff can be pla
 
 [Mod](../mod)  
 [Champions](../champions) (0/120)  
-[Items](../items)  
-[Maps](../maps)  
+[Items](../items)(0/210)  
+[Maps](../maps)(0/7)  
