@@ -59,3 +59,4 @@ Twisted Fate | Nature's Prophet, Alchemist, Ogre Magi
 Ashe | Drow
 Lux, Morgana | Rubick
 just to list some
+-Thank you geeks.united@hotmail.com for helping with this
