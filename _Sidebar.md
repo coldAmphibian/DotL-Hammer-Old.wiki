@@ -1,5 +1,5 @@
 [Home](../wiki/Home)  
-[Progress](../wiki/Progress)
+[Progress](../wiki/Progress)  
 * [Mod](../wiki/mod)
 * [Champions](../wiki/champions)
 * [Items](../wiki/items)
