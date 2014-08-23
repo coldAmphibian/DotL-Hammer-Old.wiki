@@ -1,4 +1,4 @@
-[Home](../wiki/Home)
+[Home](../wiki/Home)  
 [Progress](../wiki/Progress)
 * [Mod](../wiki/mod)
 * [Champions](../wiki/champions)
