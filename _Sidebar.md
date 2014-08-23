@@ -1,0 +1,6 @@
+[Home]../wiki//Home)
+[Progress]../wiki/Progress)
+* [Mod]../wiki/mod)
+* [Champions]../wiki/champions)
+* [Items]../wiki/items)
+* [Maps]../wiki/map)
