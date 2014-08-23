@@ -1,3 +1,4 @@
+![](http://i.imgur.com/lhHhrNL.png) 
 # Welcome to the DotL Development Wiki!
 
 Defence of the Legends is a community created League of Legends mod for Dota 2
