@@ -13,7 +13,7 @@
 * Pretty it up
 
 #####Champions
-*Add them
+* Add them
 
 #####Art
-*Add it
+* Add it
