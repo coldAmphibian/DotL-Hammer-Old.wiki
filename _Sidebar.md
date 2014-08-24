@@ -5,5 +5,6 @@
   * [Items](../wiki/items)
   * [Maps](../wiki/map)
 * [Rules (more like guidelines)](../wiki/guide)
+  * [Unit Conversion](..wiki/unit_conversion)
   * [Champion Interactions](../wiki/interactions)
   * [Skins](../wiki/skins)
