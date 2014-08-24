@@ -57,7 +57,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Lissandra](http://leagueoflegends.wikia.com/wiki/Lissandra)  | None | None | None | None | None
 [Lucian](http://leagueoflegends.wikia.com/wiki/Lucian)  | None | None | None | None | None
 [Lulu](http://leagueoflegends.wikia.com/wiki/Lulu)  | None | None | None | None | None
-[Lux](http://leagueoflegends.wikia.com/wiki/Lux)  | None | None | None | None | None
+[Lux](http://leagueoflegends.wikia.com/wiki/Lux)  | capruce@gmail.com | None | None | None | None
 [Malphite](http://leagueoflegends.wikia.com/wiki/Malphite)  | None | None | None | None | None
 [Malzahar](http://leagueoflegends.wikia.com/wiki/Malzahar)  | None | None | None | None | None
 [Maokai](http://leagueoflegends.wikia.com/wiki/Maokai)  | None | None | None | None | None
