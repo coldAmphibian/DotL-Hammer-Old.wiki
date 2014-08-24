@@ -1,4 +1,5 @@
 * [Home](../wiki/home)  
+* [Things to do](../wiki/things_to_do)
 * [Progress](../wiki/progress)  
   * [Mod](../wiki/mod)
   * [Champions](../wiki/champions)
