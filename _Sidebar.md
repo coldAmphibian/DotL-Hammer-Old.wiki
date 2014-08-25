@@ -6,7 +6,7 @@
   * [Items](../wiki/items)
   * [Maps](../wiki/map)
 * [Rules (more like guidelines)](../wiki/guide)
-  * [Unit Conversion](..wiki/unit_conversion)
+  * [Unit Conversion](..wiki/unit)
   * [Champion Interactions](../wiki/interactions)
   * [Writing Lines](../wiki/writing)
   * [Skins](../wiki/skins)
