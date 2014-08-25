@@ -43,6 +43,7 @@ So I realised writing lines for champions isn't particularly easy. Simple lines 
 #####Karma
 #####Karthus
 * Lets crash this teamfight... WITH NO SURVIVORS  
+
 #####Kassadin
 #####Katarina
 #####Kayle
