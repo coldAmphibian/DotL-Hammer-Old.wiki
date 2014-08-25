@@ -5,5 +5,5 @@ Unit values for Dota 2 are from the [Dota 2 Wiki](http://dota2wiki.com/)
 Units | Dota 2 | League of Legends
 ---|:---:|:---:
 Distance | LoL*550/750 | -
-Move Speed | 550LoL/s | -
+Move Speed | LoL*550/750 | -
 Armour | LoL/6 | -
