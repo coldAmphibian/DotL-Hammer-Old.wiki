@@ -35,7 +35,3 @@ Artists
 * skill icons
 * map textures
 * in game artwork
-
-Guides:
-* [Champion Interactions and Lines](../wiki/interactions): Basic voice acting guideline and mandatory lines  
-* [Skins](../wiki/skins)
