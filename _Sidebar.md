@@ -11,3 +11,4 @@
   * [Writing Lines](../wiki/writing)
   * [Skins](../wiki/skins)
   * [Balance](../wiki/balance)
+  * [Coding Style Guide](../wiki/style)
