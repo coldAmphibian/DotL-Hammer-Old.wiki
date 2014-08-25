@@ -8,6 +8,6 @@
 * [Rules (more like guidelines)](../wiki/guide)
   * [Unit Conversion](..wiki/unit_conversion)
   * [Champion Interactions](../wiki/interactions)
-  * [Skins](../wiki/skins)
   * [Writing Lines](../wiki/writing)
+  * [Skins](../wiki/skins)
   * [Balance](../wiki/balance)
