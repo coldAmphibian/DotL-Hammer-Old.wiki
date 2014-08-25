@@ -10,3 +10,4 @@
   * [Champion Interactions](../wiki/interactions)
   * [Skins](../wiki/skins)
   * [Writing Lines](../wiki/writing)
+  * [Balance](../wiki/balance)
