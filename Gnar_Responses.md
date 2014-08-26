@@ -1,59 +1,59 @@
 ##Gnar responses
 
- #####Spawning 
+#####Spawning
 
- #####Beginning the Battle 
+#####Beginning the Battle
 
- #####Moving 
+#####Moving
 
- #####Attacking 
+#####Attacking
 
- #####Casting a Spell
+#####Casting a Spell
 
- #####First Blood
+#####First Blood
 
- #####Killing a Hero/Champion
+#####Killing a Hero/Champion
 
- #####Killing a Rival
+#####Killing a Rival
 
- #####Failing to Kill a Hero/Champion 
+#####Failing to Kill a Hero/Champion
 
- #####Gaining a Level
+#####Gaining a Level
 
- #####Last Hitting
+#####Last Hitting
 
- #####Dying
+#####Dying
 
- #####Dying to a Rival
+#####Dying to a Rival
 
- #####Respawning
+#####Respawning
 
- #####Rare
+#####Rare
 
- #####Purchasing Items
+#####Purchasing Items
 
- #####Bottling/Activating Rune
+#####Bottling/Activating Rune
 
- #####Picking up Rune
+#####Picking up Rune
 
- #####Losing
+#####Losing
 
- #####Winning 
+#####Winning
 
- #####Taking Aegis
+#####Taking Aegis
 
- #####Attempting to Use Ability on Cooldown
+#####Attempting to Use Ability on Cooldown
 
- #####Attempting to Use Ability without Mana
+#####Attempting to Use Ability without Mana
 
- #####Thanks
+#####Thanks
 
- #####Laughter
+#####Laughter
 
- #####Taunt
+#####Taunt
 
- #####Shitty Wizard
+#####Shitty Wizard
 
- #####Crummy Wizard
+#####Crummy Wizard
 
- #####Other Situational
+#####Other Situational
