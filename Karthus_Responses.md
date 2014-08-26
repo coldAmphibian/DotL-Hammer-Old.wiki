@@ -9,12 +9,17 @@
 #####Attacking
 
 #####Casting a Spell
+LETS CRASH THIS TEAMFIGHT... WITH NO SURVIVORS
 
 #####First Blood
+First blood! My day starts, when yours ends!
 
 #####Meeting a Rival/Friend
 
+
 #####Killing a Hero/Champion
+You get an assist
+EVERYONE GETS AN ASSIST
 
 #####Killing a Rival
 
