@@ -9,17 +9,18 @@
 #####Attacking
 
 #####Casting a Spell
-LETS CRASH THIS TEAMFIGHT... WITH NO SURVIVORS
+* Taste the rainbow
+* Ult when enemy team is low: LETS CRASH THIS TEAMFIGHT... WITH NO SURVIVORS  
 
 #####First Blood
-First blood! My day starts, when yours ends!
+* First blood! My day starts, when yours ends!
 
 #####Meeting a Rival/Friend
 
 
 #####Killing a Hero/Champion
-You get an assist
-EVERYONE GETS AN ASSIST
+* You get an assist  
+* EVERYONE GETS AN ASSIST
 
 #####Killing a Rival
 
@@ -48,6 +49,7 @@ EVERYONE GETS AN ASSIST
 #####Winning
 
 #####Taking Aegis
+* NOOOOOOOOOOOOOOOOOOOOOOOOOOOOO(for 10 seconds)
 
 #####Attempting to Use Ability on Cooldown
 
