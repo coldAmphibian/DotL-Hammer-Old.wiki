@@ -41,6 +41,9 @@ Welcome to the Defense of Draven.
 #####Bottling/Activating Rune
 
 #####Picking up Rune
+**Illusion:**
+* More Draven!
+* Wow! Who are these handsome guys? 
 
 #####Losing
 
