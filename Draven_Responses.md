@@ -4,6 +4,7 @@
 
 #####Beginning the Battle
 Defense of Draven. I like it.
+
 Welcome to the Defense of Draven.
 
 #####Moving
