@@ -20,6 +20,7 @@ Welcome to the Defense of Draven.
 #####Killing a Hero/Champion
 
 #####Killing a Rival
+**Tiny/Maplphite:**It seems like Draven rocks harder than you.
 
 #####Failing to Kill a Hero/Champion
 
