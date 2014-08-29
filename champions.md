@@ -44,8 +44,8 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Jayce](http://leagueoflegends.wikia.com/wiki/Jayce)  | None | None | None | None | None
 [Jinx](http://leagueoflegends.wikia.com/wiki/Jinx)  | None | None | None | None | None
 [Karma](http://leagueoflegends.wikia.com/wiki/Karma)  | None | None | None | None | None
-[Karthus](http://leagueoflegends.wikia.com/wiki/Karthus)  | None | None | None | None | None
-[Kassadin](http://leagueoflegends.wikia.com/wiki/Kassadin)  | None | None | None | None | None
+[Karthus](http://leagueoflegends.wikia.com/wiki/Karthus)  | capruce@gmail.com | None | None | None | None
+[Kassadin](http://leagueoflegends.wikia.com/wiki/Kassadin)  | capruce@gmail.com | None | None | None | None
 [Katarina](http://leagueoflegends.wikia.com/wiki/Katarina)  | None | None | None | None | None
 [Kayle](http://leagueoflegends.wikia.com/wiki/Kayle)  | None | None | None | None | None
 [Kennen](http://leagueoflegends.wikia.com/wiki/Kennen)  | None | None | None | None | None
@@ -107,7 +107,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Urgot](http://leagueoflegends.wikia.com/wiki/Urgot)  | None | None | None | None | None
 [Varus](http://leagueoflegends.wikia.com/wiki/Varus)  | None | None | None | None | None
 [Vayne](http://leagueoflegends.wikia.com/wiki/Vayne)  | None | None | None | None | None
-[Veigar](http://leagueoflegends.wikia.com/wiki/Veigar)  | None | None | None | None | None
+[Veigar](http://leagueoflegends.wikia.com/wiki/Veigar)  | capruce@gmail.com | None | None | None | None
 [Vel'Koz](http://leagueoflegends.wikia.com/wiki/Vel%27Koz)  | None | None | None | None | None
 [Vi](http://leagueoflegends.wikia.com/wiki/Vi)  | None | None | None | None | None
 [Viktor](http://leagueoflegends.wikia.com/wiki/Viktor)  | None | None | None | None | None
