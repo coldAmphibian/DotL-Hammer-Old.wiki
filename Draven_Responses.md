@@ -3,9 +3,9 @@
 #####Spawning
 
 #####Beginning the Battle
-Defense of Draven. I like it.
+* Defense of Draven. I like it.
 
-Welcome to the Defense of Draven.
+* Welcome to the Defense of Draven.
 
 #####Moving
 
