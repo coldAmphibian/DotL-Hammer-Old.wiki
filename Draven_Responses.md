@@ -20,7 +20,8 @@
 #####Killing a Hero/Champion
 
 #####Killing a Rival
-**Tiny/Malphite:** It seems like Draven rocks harder than you.
+Tiny/Malphite:
+* It seems like Draven rocks harder than you.
 
 #####Failing to Kill a Hero/Champion
 
