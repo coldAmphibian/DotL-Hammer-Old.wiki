@@ -7,8 +7,8 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Aatrox](http://leagueoflegends.wikia.com/wiki/Aatrox)  | None | None | None | None | None
 [Ahri](http://leagueoflegends.wikia.com/wiki/Ahri)  | None | None | None | None | None
 [Akali](http://leagueoflegends.wikia.com/wiki/Akali)  | None | None | None | None | None
-[Alistar](http://leagueoflegends.wikia.com/wiki/Alistar)  | None | None | None | None | None
-[Amumu](http://leagueoflegends.wikia.com/wiki/Amumu)  | None | None | None | None | None
+[Alistar](http://leagueoflegends.wikia.com/wiki/Alistar)  | robotdevilinside@gmail.com | None | None | None | None
+[Amumu](http://leagueoflegends.wikia.com/wiki/Amumu)  | robotdevilinside@gmail.com | None | None | None | None
 [Anivia](http://leagueoflegends.wikia.com/wiki/Anivia)  | None | None | None | None | None
 [Annie](http://leagueoflegends.wikia.com/wiki/Annie)  | None | None | None | None | None
 [Ashe](http://leagueoflegends.wikia.com/wiki/Ashe)  | None | None | None | None | None
@@ -17,8 +17,8 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Braum](http://leagueoflegends.wikia.com/wiki/Braum)  | None | None | None | None | None
 [Caitlyn](http://leagueoflegends.wikia.com/wiki/Caitlyn)  | None | None | None | None | None
 [Cassiopeia](http://leagueoflegends.wikia.com/wiki/Cassiopeia)  | None | None | None | None | None
-[Cho'Gath](http://leagueoflegends.wikia.com/wiki/Cho%27Gath)  | None | None | None | None | None
-[Corki](http://leagueoflegends.wikia.com/wiki/Corki)  | None | None | None | None | None
+[Cho'Gath](http://leagueoflegends.wikia.com/wiki/Cho%27Gath)  | robotdevilinside@gmail.com | None | None | None | None
+[Corki](http://leagueoflegends.wikia.com/wiki/Corki)  | robotdevilinside@gmail.com | None | None | None | None
 [Darius](http://leagueoflegends.wikia.com/wiki/Darius)  | None | None | None | None | None
 [Diana](http://leagueoflegends.wikia.com/wiki/Diana)  | None | None | None | None | None
 [Dr. Mundo](http://leagueoflegends.wikia.com/wiki/Dr._Mundo)  | None | None | None | None | None
@@ -70,7 +70,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Nautilus](http://leagueoflegends.wikia.com/wiki/Nautilus)  | None | None | None | None | None
 [Nidalee](http://leagueoflegends.wikia.com/wiki/Nidalee)  | None | None | None | None | None
 [Nocturne](http://leagueoflegends.wikia.com/wiki/Nocturne)  | None | None | None | None | None
-[Nunu](http://leagueoflegends.wikia.com/wiki/Nunu)  | None | None | None | None | None
+[Nunu](http://leagueoflegends.wikia.com/wiki/Nunu)  | robotdevilinside@gmail.com | None | None | None | None
 [Olaf](http://leagueoflegends.wikia.com/wiki/Olaf)  | None | None | None | None | None
 [Orianna](http://leagueoflegends.wikia.com/wiki/Orianna)  | None | None | None | None | None
 [Pantheon](http://leagueoflegends.wikia.com/wiki/Pantheon)  | None | None | None | None | None
@@ -83,7 +83,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Rumble](http://leagueoflegends.wikia.com/wiki/Rumble)  | None | None | None | None | None
 [Ryze](http://leagueoflegends.wikia.com/wiki/Ryze)  | None | None | None | None | None
 [Sejuani](http://leagueoflegends.wikia.com/wiki/Sejuani)  | None | None | None | None | None
-[Shaco](http://leagueoflegends.wikia.com/wiki/Shaco)  | None | None | None | None | None
+[Shaco](http://leagueoflegends.wikia.com/wiki/Shaco)  | robotdevilinside@gmail.com | None | None | None | None
 [Shen](http://leagueoflegends.wikia.com/wiki/Shen)  | None | None | None | None | None
 [Shyvana](http://leagueoflegends.wikia.com/wiki/Shyvana)  | None | None | None | None | None
 [Singed](http://leagueoflegends.wikia.com/wiki/Singed)  | None | None | None | None | None
