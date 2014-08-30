@@ -41,7 +41,7 @@
 #####Bottling/Activating Rune
 
 #####Picking up Rune
-**Illusion:**
+Illusion:
 * More Draven!
 * Wow! Who are these handsome guys? 
 
