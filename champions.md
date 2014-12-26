@@ -11,7 +11,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Amumu](http://leagueoflegends.wikia.com/wiki/Amumu)  | robotdevilinside@gmail.com | None | None | None | None
 [Anivia](http://leagueoflegends.wikia.com/wiki/Anivia)  | None | None | None | None | None
 [Annie](http://leagueoflegends.wikia.com/wiki/Annie)  | None | None | None | None | None
-[Ashe](http://leagueoflegends.wikia.com/wiki/Ashe)  | None | None | None | None | None
+[Ashe](http://leagueoflegends.wikia.com/wiki/Ashe)  | rockytvbr@gmail.com | None | None | None | None
 [Blitzcrank](http://leagueoflegends.wikia.com/wiki/Blitzcrank)  | None | None | None | None | None
 [Brand](http://leagueoflegends.wikia.com/wiki/Brand)  | None | None | None | None | None
 [Braum](http://leagueoflegends.wikia.com/wiki/Braum)  | None | None | None | None | None
