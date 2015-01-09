@@ -10,7 +10,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Alistar](http://leagueoflegends.wikia.com/wiki/Alistar)  | robotdevilinside@gmail.com | None | None | None | None
 [Amumu](http://leagueoflegends.wikia.com/wiki/Amumu)  | robotdevilinside@gmail.com | None | None | None | None
 [Anivia](http://leagueoflegends.wikia.com/wiki/Anivia)  | None | None | None | None | None
-[Annie](http://leagueoflegends.wikia.com/wiki/Annie)  | None | None | None | None | None
+[Annie](http://leagueoflegends.wikia.com/wiki/Annie)  | thierry.berger@epitech.eu | None | None | None | None
 [Ashe](http://leagueoflegends.wikia.com/wiki/Ashe)  | rockytvbr@gmail.com | None | None | None | None
 [Blitzcrank](http://leagueoflegends.wikia.com/wiki/Blitzcrank)  | None | None | None | None | None
 [Brand](http://leagueoflegends.wikia.com/wiki/Brand)  | None | None | None | None | None
