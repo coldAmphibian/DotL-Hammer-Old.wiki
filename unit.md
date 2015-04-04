@@ -10,7 +10,7 @@ Armour | LoL/6 | -
 
 
 ### Attack Speed
-Every champion should start with 100 ms.
+Every champion should start with 100 attack speed.
 
 Champions | Base Attack Time | ASPD gain per level 
 ---|:---:|:---:
