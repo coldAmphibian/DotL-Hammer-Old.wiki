@@ -138,3 +138,5 @@ Zed | 1.52 | 3.1
 Ziggs | 1.524256 | 2
 Zilean | 1.6 | 2.13
 Zyra | 1.6 | 2.11
+
+**[Information on attack ranges is here](http://leagueoflegends.wikia.com/wiki/Range)**
