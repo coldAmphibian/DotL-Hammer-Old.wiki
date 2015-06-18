@@ -21,7 +21,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Corki](http://leagueoflegends.wikia.com/wiki/Corki)  | robotdevilinside@gmail.com | None | None | None | None
 [Darius](http://leagueoflegends.wikia.com/wiki/Darius)  | None | None | None | None | None
 [Diana](http://leagueoflegends.wikia.com/wiki/Diana)  | None | None | None | None | None
-[Dr. Mundo](http://leagueoflegends.wikia.com/wiki/Dr._Mundo)  | None | None | None | None | None
+[Dr. Mundo](http://leagueoflegends.wikia.com/wiki/Dr._Mundo)  | will@thealpacalypse.me | None | None | None | None
 [Draven](http://leagueoflegends.wikia.com/wiki/Draven)  | None | None | None | None | None
 [Elise](http://leagueoflegends.wikia.com/wiki/Elise)  | None | None | None | None | None
 [Evelynn](http://leagueoflegends.wikia.com/wiki/Evelynn)  | None | None | None | None | None
