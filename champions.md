@@ -53,7 +53,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Kog'Maw](http://leagueoflegends.wikia.com/wiki/Kog%27Maw)  | None | None | None | None | None
 [LeBlanc](http://leagueoflegends.wikia.com/wiki/LeBlanc)  | None | None | None | None | None
 [Lee Sin](http://leagueoflegends.wikia.com/wiki/Lee_Sin)  | None | None | None | None | None
-[Leona](http://leagueoflegends.wikia.com/wiki/Leona)  | None | None | None | None | None
+[Leona](http://leagueoflegends.wikia.com/wiki/Leona)  | kingmirazz@gmail.com | None | None | None | None
 [Lissandra](http://leagueoflegends.wikia.com/wiki/Lissandra)  | None | None | None | None | None
 [Lucian](http://leagueoflegends.wikia.com/wiki/Lucian)  | None | None | None | None | None
 [Lulu](http://leagueoflegends.wikia.com/wiki/Lulu)  | None | None | None | None | None
