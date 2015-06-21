@@ -90,7 +90,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Sion](http://leagueoflegends.wikia.com/wiki/Sion)  | None | None | None | None | None
 [Sivir](http://leagueoflegends.wikia.com/wiki/Sivir)  | None | None | None | None | None
 [Skarner](http://leagueoflegends.wikia.com/wiki/Skarner)  | None | None | None | None | None
-[Sona](http://leagueoflegends.wikia.com/wiki/Sona)  | None | None | None | None | None
+[Sona](http://leagueoflegends.wikia.com/wiki/Sona)  | kingmirazz@gmail.com | None | None | None | None
 [Soraka](http://leagueoflegends.wikia.com/wiki/Soraka)  | None | None | None | None | None
 [Swain](http://leagueoflegends.wikia.com/wiki/Swain)  | None | None | None | None | None
 [Syndra](http://leagueoflegends.wikia.com/wiki/Syndra)  | None | None | None | None | None
