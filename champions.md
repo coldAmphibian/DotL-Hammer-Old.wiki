@@ -2,6 +2,8 @@
 
 If you would like to work on a champion, place your email in the field in which you're working in. This is so that if someone wants to collaborate with you, they can do so by messaging you using that email.
 
+Once you decide what hero you are going to override, please fill in [this](..Hero_Overriding) table.
+
 Champion | Programming | Model | Sounds | Voice | Art
 --- |:---:|:---:|:---:|:---:|:---:
 [Aatrox](http://leagueoflegends.wikia.com/wiki/Aatrox)  | None | None | None | None | None
