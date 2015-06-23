@@ -2,3 +2,4 @@ Below is a table full of all the heroes in dota. If you decide to override a her
 
 Hero | Champion | Programmer(s)
 --- |:---:|:---:
+Abaddon | |
