@@ -6,7 +6,7 @@ Abaddon | |
 Abyssal Underlord* | |
 Alchemist | |
 Ancient  Apparition | |
-Anti-Mage | |
+Anti-Mage | Kassadin | capruce@gmail.com
 Arc Warden* | |
 Axe | |
 Bane | |
