@@ -4,7 +4,7 @@ Hero | Champion | Programmer(s)
 --- |:---:|:---:
 Abaddon | |
 Abyssal Underlord* | |
-Alchemist | |
+Alchemist | Dr. Mundo | will@thealpacalypse.me
 Ancient  Apparition | |
 Anti-Mage | Kassadin | capruce@gmail.com
 Arc Warden* | |
