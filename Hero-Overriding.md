@@ -112,4 +112,4 @@ Windranger | Lux | capruce@gmail.com
 Winter Wyvern | |
 Witch Doctor | |
 Wraith King | |
-Zeus | |
+Zeus | Ezreal | victor.panisa@gmail.com
