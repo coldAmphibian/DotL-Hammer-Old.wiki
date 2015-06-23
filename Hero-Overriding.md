@@ -28,7 +28,7 @@ Dazzle | |
 Death Prophet | |
 Disruptor | |
 Doom | |
-Dragon Knight | |
+Dragon Knight | Leona | kingmirazz@gmail.com
 Drow Ranger | |
 Earth Spirit | |
 Earthshaker | |
@@ -71,7 +71,7 @@ Outhouse Decorator | |
 Phantom Lancer | |
 Phoenix | |
 Puck | |
-Pudge | |
+Pudge | Blitzcrank | kingmirazz@gmail.com
 Pugna | |
 Queen of Pain | |
 Razor | |
