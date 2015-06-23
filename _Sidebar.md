@@ -3,8 +3,7 @@
 * [Progress](../wiki/progress)  
   * [Mod](../wiki/mod)
   * [Champions](../wiki/champions)
-  
-* asd
+  *test
   * [Items](../wiki/items)
   * [Maps](../wiki/map)
 * [Rules (more like guidelines)](../wiki/guide)
