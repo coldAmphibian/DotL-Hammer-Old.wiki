@@ -12,7 +12,7 @@ Axe | |
 Bane | |
 Batrider | |
 Beastmaster | |
-Bloodseeker | |
+Bloodseeker | Garen | brunorochaesilva@gmail.com
 Bounty Hunter | |
 Brewmaster | |
 Bristleback | |
