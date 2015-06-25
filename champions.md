@@ -33,7 +33,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Fizz](http://leagueoflegends.wikia.com/wiki/Fizz)  | None | None | None | None | None
 [Galio](http://leagueoflegends.wikia.com/wiki/Galio)  | None | None | None | None | None
 [Gangplank](http://leagueoflegends.wikia.com/wiki/Gangplank)  | None | None | None | None | None
-[Garen](http://leagueoflegends.wikia.com/wiki/Garen)  | None | None | None | None | None
+[Garen](http://leagueoflegends.wikia.com/wiki/Garen)  | brunorochaesilva@gmail.com | None | None | None | None
 [Gnar](http://leagueoflegends.wikia.com/wiki/Gnar)  | None | None | None | None | None
 [Gragas](http://leagueoflegends.wikia.com/wiki/Gragas)  | None | None | None | None | None
 [Graves](http://leagueoflegends.wikia.com/wiki/Graves)  | None | None | None | None | None
@@ -90,7 +90,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Shyvana](http://leagueoflegends.wikia.com/wiki/Shyvana)  | None | None | None | None | None
 [Singed](http://leagueoflegends.wikia.com/wiki/Singed)  | None | None | None | None | None
 [Sion](http://leagueoflegends.wikia.com/wiki/Sion)  | None | None | None | None | None
-[Sivir](http://leagueoflegends.wikia.com/wiki/Sivir)  | None | None | None | None | None
+[Sivir](http://leagueoflegends.wikia.com/wiki/Sivir)  | brunorochaesilva@gmail.com | None | None | None | None
 [Skarner](http://leagueoflegends.wikia.com/wiki/Skarner)  | None | None | None | None | None
 [Sona](http://leagueoflegends.wikia.com/wiki/Sona)  | kingmirazz@gmail.com | None | None | None | None
 [Soraka](http://leagueoflegends.wikia.com/wiki/Soraka)  | None | None | None | None | None
