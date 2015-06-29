@@ -119,7 +119,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Wukong](http://leagueoflegends.wikia.com/wiki/Wukong)  | None | None | None | None | None
 [Xerath](http://leagueoflegends.wikia.com/wiki/Xerath)  | None | None | None | None | None
 [Xin Zhao](http://leagueoflegends.wikia.com/wiki/Xin_Zhao)  | None | None | None | None | None
-[Yasuo](http://leagueoflegends.wikia.com/wiki/Yasuo)  | None | None | None | None | None
+[Yasuo](http://leagueoflegends.wikia.com/wiki/Yasuo)  | brunorochaesilva@gmail.com | None | None | None | None
 [Yorick](http://leagueoflegends.wikia.com/wiki/Yorick)  | None | None | None | None | None
 [Zac](http://leagueoflegends.wikia.com/wiki/Zac)  | None | None | None | None | None
 [Zed](http://leagueoflegends.wikia.com/wiki/Zed)  | None | None | None | None | None
