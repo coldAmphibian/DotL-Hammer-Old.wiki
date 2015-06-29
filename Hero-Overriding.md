@@ -81,10 +81,10 @@ Sand King | |
 Shadow Demon | |
 Shadow Fiend | |
 Shadow Shaman | |
-Silencer | |
+Silencer | Sivir | brunorochaesilva@gmail.com
 Skywrath Mage | |
 Slardar | |
-Slark | |
+Slark | Yasuo | brunorochaesilva@gmail.com
 Sniper | |
 Spectre | |
 Spirit Breaker | |
