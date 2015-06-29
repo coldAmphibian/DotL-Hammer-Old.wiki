@@ -50,7 +50,7 @@ Leshrac | |
 Lich | |
 Lifestealer | |
 Lina | |
-Lion | |
+Lion | Veigar | capruce@gmail.com
 Lone Druid | |
 Luna | |
 Lycan | |
