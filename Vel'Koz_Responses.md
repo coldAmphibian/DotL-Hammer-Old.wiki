@@ -48,27 +48,27 @@
 * Charging.
 * Priming.
 
-####Casting Plasma Fission
+######Casting Plasma Fission
 * Gathering plasma energy.
 * Fissioning plasma energy.
 * Preparing plasma fission.
 
-####Casting Void Rift
+######Casting Void Rift
 * Preparing void rift.
 * Exposing void energies.
 * Releasing void energies.
 
-####Casting Tectonic Disruption
+######Casting Tectonic Disruption
 * Analyzing ground surface.
 * Disrupting crust.
 * Destabilizing earth.
 
-####Casting Lifeform Disintegration Ray
-Total concentration now required.
-Reducing to base atomic particles.
-Energy to maximum output.
-Commencing purposeful disintegration.
-Preparing lifeform disintegration ray.
+######Casting Lifeform Disintegration Ray
+* Total concentration now required.
+* Reducing to base atomic particles.
+* Energy to maximum output.
+* Commencing purposeful disintegration.
+* Preparing lifeform disintegration ray.
 
 #####First Blood
 * First blood, successfully analyzed.
