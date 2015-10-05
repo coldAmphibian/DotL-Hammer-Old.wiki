@@ -47,7 +47,7 @@ Keeper of the Light | |
 Kunkka | |
 Legion Commander | |
 Leshrac | |
-Lich | |
+Lich | Brand | victor.panisa@gmail.com
 Lifestealer | |
 Lina | |
 Lion | Veigar | capruce@gmail.com
