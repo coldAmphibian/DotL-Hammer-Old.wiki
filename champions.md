@@ -82,7 +82,7 @@ Champion | Programming | Model | Sounds | Voice | Art
 [Renekton](http://leagueoflegends.wikia.com/wiki/Renekton)  | None | None | None | None | None
 [Rengar](http://leagueoflegends.wikia.com/wiki/Rengar)  | None | None | None | None | None
 [Riven](http://leagueoflegends.wikia.com/wiki/Riven)  | None | None | None | None | None
-[Rumble](http://leagueoflegends.wikia.com/wiki/Rumble)  | None | None | None | None | None
+[Rumble](http://leagueoflegends.wikia.com/wiki/Rumble)  | hasaanjaved@gmail.com | None | None | None | None
 [Ryze](http://leagueoflegends.wikia.com/wiki/Ryze)  | None | None | None | None | None
 [Sejuani](http://leagueoflegends.wikia.com/wiki/Sejuani)  | None | None | None | None | None
 [Shaco](http://leagueoflegends.wikia.com/wiki/Shaco)  | robotdevilinside@gmail.com | None | None | None | None
