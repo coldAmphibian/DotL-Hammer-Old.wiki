@@ -94,7 +94,7 @@ Techies | |
 Templar Assassin | |
 Terrorblade | |
 Tidehunter | |
-Timbersaw | |
+Timbersaw | Rumble | hasaanjaved@gmail.com
 Tinker | |
 Tiny | |
 Treant Protector | |
